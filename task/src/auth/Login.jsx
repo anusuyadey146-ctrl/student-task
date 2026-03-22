@@ -1,20 +1,20 @@
-import React, { useState } from 'react'
-import { Link } from 'react-router'
-import Register from './Register';
-import { toast } from 'react-toastify';
+import React, { useState } from "react";
+import { Link } from "react-router";
+import Register from "./Register";
+import { toast } from "react-toastify";
 
 function Login() {
- let [email,setEmail] = useState("")
- let [password,setPassword] = useState("")
+  let [email, setEmail] = useState("");
+  let [password, setPassword] = useState("");
 
- let pressedLogin=(event)=>{
-  event.preventDefault();
-  console.log("email:",email);
-  console.log("password:",password);
-  if (!email || !password){
-    return toast.error("email and password are required")
-  }
- }
+  let pressedLogin = (event) => {
+    event.preventDefault();
+    console.log("email:", email);
+    console.log("password:", password);
+    if (!email || !password) {
+      return toast.error("email and password are required");
+    }
+  };
 
   return (
     <div className="max-h-screen">
@@ -91,7 +91,7 @@ function Login() {
 
           <div className="w-1/2 md:block hidden ">
             <img
-              src="https://thumbs.dreamstime.com/b/female-student-character-learning-multitasking-switching-different-activities-vector-illustration-young-woman-solving-262606091.jpg"
+              src="https://img.freepik.com/premium-vector/student-homework-schedule-task-learning_864013-2123.jpg"
               className="rounded-2xl h-full border-blue-700 "
               alt="page img"
             />

@@ -109,7 +109,7 @@ function Register() {
 
           <div className="w-1/2 md:block hidden ">
             <img
-              src="https://thumbs.dreamstime.com/b/female-student-character-learning-multitasking-switching-different-activities-vector-illustration-young-woman-solving-262606091.jpg"
+              src="https://img.freepik.com/premium-vector/student-homework-schedule-task-learning_864013-2123.jpg"
               className="rounded-2xl h-full"
               alt="page img"
             />
